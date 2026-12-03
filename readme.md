@@ -8,3 +8,5 @@ This extension allows you to login by any user using one master password
 Tutorials
 ---------
 - [How to restore access to eZ Publish](http://blog.nxcgroup.com/2012/how-to-restore-access-to-ez-publish/)
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.

@@ -12,6 +12,7 @@ class nxc_master_passwordInfo
 		return array(
 			'Name'      => 'NXC Master Password',
 			'Version'   => '1.0',
+			'Official status'   => 'Community Project',
 			'Author'    => 'SD / NXC International SA',
 			'Copyright' => 'Copyright &copy; ' . date( 'Y' ) . ' <a href="http://nxc.no" target="blank">NXC Consulting</a>'
 		);
